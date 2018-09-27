@@ -9,6 +9,9 @@
   * Técnico em Informática - IFPE
   * Técnico em Programação Web - ETEPE
 
+[Danillo Moraes:](https://github.com/DanilloMLS)
+  * Graduando em Ciência da Computação - UFRPE/UAG 
+
 
 ## Matriz de Competências
 
