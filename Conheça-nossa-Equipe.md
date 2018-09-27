@@ -14,7 +14,7 @@
 
 [Naira Torres:](https://github.com/NairaTorres)
   * Graduanda em Ciência da Computação - UFRPE/UAG
-  * Técnico em Informática - IFPE
+  * Técnico em Informática - IFPE - Campus Garanhuns
 
 ## Matriz de Competências
 
