@@ -1,6 +1,9 @@
 [Felipe Oliveira:](https://github.com/flpdias14)
   * Graduando em Ciência da Computação - UFRPE/UAG 
 
+[Fagner:](https://github.com/FagnerPulca)
+  * Graduando em Ciência da Computação - UFRPE/UAG 
+
 [Rafael Miranda:](https://github.com/RafaelMarquesMiranda)
   * Graduando em Ciência da Computação - UFRPE/UAG
   * Técnico em Informática - IFPE
