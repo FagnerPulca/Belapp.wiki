@@ -5,7 +5,7 @@ Essa aplicação foi desenvolvida para a disciplina de Projeto de Desenvolviment
 
 
 Confira também nosso 
-    [Vídeo Pitch](https://www.youtube.com/watch?v=rNrRng4rBb8&feature=youtu.be) 
+    [Vídeo Pitch](https://www.youtube.com/watch?v=rNrRng4rBb8&feature=youtu.be) \n
     [Modelo Canvas](https://canvanizer.com/canvas/reYWXoA3MCJge) 
     [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2199974) 
     [Matriz de Valor](https://drive.google.com/file/d/1i3CyDVXfNoM2SjLp9wh_HlS78bAimQi7/view?usp=sharing) 
