@@ -21,7 +21,7 @@
 |Membro|Competências|Papel|Disponibilidade|Comunicação|
 |:-----:|:----:|:------:|:-----:|:------:|
 |Felipe|Java, Android, MySQL, Python, Laravel|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
-|Rafael|Java ,php , POO ,sql , Bootstrap, html, css , javaScript|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
+|Rafael|Java ,php,sql , Bootstrap, html, css , javaScript|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
 |Danillo|Java, Python, MySQL| Desenvolvedor/Testador |15h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
 |Fagner|Java, Python, MySQL e Laravel(Básico)| Desenvolvedor/Testador |10h/semana|Presencial(4h/semana), Grupo Email, Hangout, WhatsApp|
 |Naira|Java, MySQL, php, html, css, VB.net|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, WhatsApp|
