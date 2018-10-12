@@ -58,7 +58,7 @@ Toda classe e método público não trivial que você escreve deve conter um com
         org.apache.commons.io.FileUtils.copyFile(from, to);
     }
 ```
-Lembrando que o nome e o conteúdo de um método devem tornar o uso dos comentários desnecessário.
+Lembrando que o nome e o conteúdo de um método devem tornar o uso de comentários desnecessário.
 
 ### Escrita de Métodos
 --------------
@@ -105,7 +105,7 @@ if(condicao){
 
 if(condicao) corpo();
 ```
-Mas esse tipo de código é uma má prática:
+Mas esse tipo de código é uma **má prática**:
 ```
 if(condicao)
     corpo();
@@ -173,11 +173,11 @@ Veja que existem casos em que essas regras não serão possíveis de aplicar. Po
 ### Arquivos de Definição de Valores
 Arquivos de recursos na pasta `res\values` são definidos no __plural__
 por exemplo: 
-`strings.xml` - Strings Localizáveis
-`styles.xml` - Contém todos os temas, Estilos de Layout
-`colors.xml` - Lista de Cores
-`dimens.xml` - Dimensões utilizadas nos layouts 
-`config.xml` - Guarda informações para configurar o projeto (urls, chaves de APIS)
+* `strings.xml` - Strings Localizáveis
+* `styles.xml` - Contém todos os temas, Estilos de Layout
+* `colors.xml` - Lista de Cores
+* `dimens.xml` - Dimensões utilizadas nos layouts 
+* `config.xml` - Guarda informações para configurar o projeto (urls, chaves de APIS)
 
 ### Fechamento de TAGs
 
