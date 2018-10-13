@@ -1,5 +1,6 @@
 Bem vindo ao Wiki do Belapp!
 
+![](https://github.com/FagnerPulca/Bellapp/blob/master/belapp.jpeg)
 O Belapp é um aplicativo que viabiliza a comunicação e agendamento entre o cliente e o profissional de beleza (que trabalha em salão ou autônomo) de forma simples, rápida, confiável e gratuita.
 Essa aplicação foi desenvolvida para a disciplina de Projeto de Desenvolvimento do curso de Bacharelado em Ciência da Computação da UFRPE-UAG.
 
