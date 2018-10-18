@@ -16,7 +16,7 @@
   * Graduanda em Ciência da Computação - UFRPE/UAG
   * Técnico em Informática - IFPE - Campus Garanhuns
 
-[Gleison Araujo:] (https://github.com/glaa)
+[Gleison Araujo:](https://github.com/glaa)
   * Licenciado Pleno em Matemática - UPE - Campos Garanhuns
   * Graduando em Ciência da Computação - UFRPE/UAG
 
