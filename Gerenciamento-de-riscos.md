@@ -1,9 +1,9 @@
 # Tabela de riscos
-Data      | Risco  | Prioridade     | status    |  Solução 
---------- | ------------------------|---------- |-----------|-----------------------------------------------------------
-09/2018   |Dificuldade de realizar reuniões presenciais       |Alta      |  Vigente |Reuniões via Hangout e elaboração de relatório de cada reunião presencial 
-10/2018   |Uso de tecnologia nova |Média        |Vigente       | Planejar estudo e treinamento interno 
-10/2018   |Versão para profissional do APP |  Alta |Abortado | Não sera criada versão para profissional 
+ Risco  | Prioridade     |Responsável| status    |  Solução 
+--------| ------------------------|---------- |-----------|-----------------------------------------------------------
+Dificuldade de realizar reuniões presenciais      |Todos |Alta      |  Vigente |Reuniões via Hangout e elaboração de relatório de cada reunião presencial 
+Uso de tecnologia nova |Todos |Média        |Vigente       | Planejar estudo e treinamento interno 
+Versão para profissional do APP |Todos |  Alta |Abortado | Não sera criada versão para profissional 
                      
 
 
