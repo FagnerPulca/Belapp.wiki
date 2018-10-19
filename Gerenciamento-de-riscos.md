@@ -1,5 +1,5 @@
 # Tabela de riscos
- Risco  | Prioridade     |Responsável| status    |  Solução 
+ Risco  |Responsável     |Prioridade | status    |  Solução 
 --------| ------------------------|---------- |-----------|-----------------------------------------------------------
 Dificuldade de realizar reuniões presenciais      |Todos |Alta      |  Vigente |Reuniões via Hangout e elaboração de relatório de cada reunião presencial 
 Uso de tecnologia nova |Todos |Média        |Vigente       | Planejar estudo e treinamento interno 
