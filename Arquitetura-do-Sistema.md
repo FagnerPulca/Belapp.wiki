@@ -1,7 +1,7 @@
 # 1. Introdução
 Neste documento  você encontra  a apresentação da arquitetura práticas recomendadas que vai ser utilizada na implementação do sistema bem como restrições seguidas no projeto.
 
-#2. Arquitetura
+# 2. Arquitetura
 O padrão de arquitetura escolhido para o projeto foi o MVP (Model View Presenter). Esse padrão divide o código entre as camadas Model, View e Presenter:  
 
 View é responsável por manipular os eventos da interface do usuário e gerenciar os elementos que serão mostrados para o usuário. 
