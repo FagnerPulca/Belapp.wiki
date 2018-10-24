@@ -1,1 +1,0 @@
-Descrição de aspectos arquiteturais da aplicação
