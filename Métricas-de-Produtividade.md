@@ -1,21 +1,25 @@
-# Insights do GitHub
+# Métrica de desempenho: Cumprimento de tarefas direcionadas
 
-O GitHub dispõe de gráficos que facilitam a avaliação da produtividade por membro da equipe, de forma a facilitar o acompanhamento de cada membro em situações em a equipe não tem condições de se encontrar frequentemente e uma avaliação presencial não pode ser realizada. Algumas possibilidades incluem: número de commits, merges e pull requests realizados no repositório, com detalhes de arquivos (sejam eles de código-fonte ou não) atualizados, submetidos ou removidos.
+## Descrição
 
-Um resumo do quantitativo de pull requests e commits por ser visto na tela abaixo. Note que o quantitativo de commits se deu por membro da equipe.
-
-![Quantitativo de Pull Requests](https://github.com/FagnerPulca/Belapp/blob/master/metricas_github1.png)
-
-É possível visualizar detalhadamente o quantitativo de commits da equipe todas pelo próximo gráfico.
-
-![Commits de toda a equipe](https://github.com/FagnerPulca/Belapp/blob/master/metricas_github2.png)
-
-Finalmente, o quantitativo de cada membro da equipe pode ser visto nos gráficos a seguir.
-
-![Quantitativo de Commits por membros](https://github.com/FagnerPulca/Belapp/blob/master/metricas_github3.png)
-
-# Pivotal Tracker
-
-Fornece dados sobre a velocidade do projeto, US’s aceitas, inicializadas e rejeitadas. Atua como um organizador de tarefas indicando o que já foi feito, o que ainda há de ser feito e o que está sendo realizado no momento. Também permite que o usemos para abrigar o escopo do projeto, isto é, as funcionalidades a serem desenvolvidas. Tais dados são importantes para a tomada de decisões, escolha de atividades para as iterações e identificação de problemas.
-
-![Analytics do Pivotal Tracker](https://github.com/FagnerPulca/Belapp/blob/master/metricas_pivotal1.png)
+Acompanhamento individual no cumprimento de tarefas direcionadas:
+* Conclusão de US
+1. Descrição: construção e submissão das US’s, mas podem ser feitas em duplas/trios;
+2. Justificativa: São as funcionalidades necessárias para que o aplicativo seja desenvolvido;
+3. Forma de acompanhamento: checagem do GitHub para as histórias selecionadas e checagem individual de cada membro responsável.
+* Testes Unitários/Aceitação/Usabilidade
+1. Descrição: realização de testes, busca e correção de erros;
+2. Justificativa: Necessários para remover erros que impedem o seguimento do projeto:
+3. Forma de acompanhamento: Verificação e acompanhamento da elaboração e execução dos testes.
+* Administração do banco de dados
+1. Descrição: Construção, ajustes e abastecimento do banco de dados;
+2. Justificativa: A administração é necessária para o abastecimento de dados que serão usados para testar o aplicativo;
+3. Forma de acompanhamento: checagem regular do banco de dados pelo gerente e checagem do trabalho com os membros responsáveis.
+* Atualização do Site/Pivotal
+1. Descrição: Criação, atualização, eliminação e revisão das páginas do Wiki e atualização do Pivotal;
+2. Justificativa: O Wiki deve conter as informações necessárias do projeto, de forma clara e precisa;
+3. Forma de acompanhamento: verificação regular do site e da criação do conteúdo para seu abastecimento.
+* Outras tarefas
+1. Descrição: integração das ferramentas com o repositório, mudanças, entre outras tarefas importantes que não se encaixam nas anteriores e que porventura surgirão com o tempo;
+2.Justificativa: essas tarefas (como a integração) são importantes para o andamento do projeto e possivelmente aparecerão com o tempo;
+3. Forma de acompanhamento: acompanhamento com os membros responsáveis.
