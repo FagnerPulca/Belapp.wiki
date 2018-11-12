@@ -21,5 +21,5 @@ Acompanhamento individual no cumprimento de tarefas direcionadas:
 3. Forma de acompanhamento: verificação regular do site e da criação do conteúdo para seu abastecimento.
 * Outras tarefas
 1. Descrição: integração das ferramentas com o repositório, mudanças, entre outras tarefas importantes que não se encaixam nas anteriores e que porventura surgirão com o tempo;
-2.Justificativa: essas tarefas (como a integração) são importantes para o andamento do projeto e possivelmente aparecerão com o tempo;
+2. Justificativa: essas tarefas (como a integração) são importantes para o andamento do projeto e possivelmente aparecerão com o tempo;
 3. Forma de acompanhamento: acompanhamento com os membros responsáveis.
