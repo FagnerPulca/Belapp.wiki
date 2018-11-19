@@ -5,4 +5,5 @@ Na classe `Instumentation` adicione a anotação:
 `@CucumberOptions(
         features = "features",
         glue = "br.com.belapp.belapp.test")
+
 public class Instrumentation extends MonitoringInstrumentation {...`
