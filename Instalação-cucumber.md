@@ -2,7 +2,7 @@ Siga este tutorial [link](https://proandroiddev.com/be-da-developer-cucumber-on-
 
 Na classe `Instumentation` adicione a anotação:
 
-``@CucumberOptions(
+`@CucumberOptions(
         features = "features",
         glue = "br.com.belapp.belapp.test")
 public class Instrumentation extends MonitoringInstrumentation {...`
